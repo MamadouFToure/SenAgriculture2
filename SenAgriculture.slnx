@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FrontSenAgriculture/FrontSenAgriculture.csproj">
+    <BuildDependency Project="MetierSenAgriculture/MetierSenAgriculture.csproj" />
+  </Project>
+  <Project Path="MetierSenAgriculture/MetierSenAgriculture.csproj" />
+</Solution>
